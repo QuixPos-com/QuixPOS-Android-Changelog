@@ -4,6 +4,7 @@
 
 | Date | Commit | Summary |
 | --- | --- | --- |
+| 2026-12-12 | [`0f7359a`](0f7359a.md) | Added tappable Euro banknote and coin icons in authentic Euro colors to the cash checkout dialog (`Bar abschließen`) for fast cash-given entry, and refined the 3-column `Kassenbestand bestätigen` dialog so the summary bar spans only columns 1–2 (letting the keypad column start at the top) and the `Tagesabschluss ausführen` button stays fixed above the dynamic mismatch/match box. |
 | 2026-12-12 | [`9b3f516`](9b3f516.md) | Switched the cash balance confirmation dialog (`Kassenbestand bestätigen`) to a 3-column layout (`Scheine` \| `Münzen` \| `Keypad & Actions`) on landscape and wide tablet screens so the virtual numeric keypad stays visible without scrolling, and enabled 2-decimal floating-comma (cent-shift) price entry in the `+ Position` and `Position bearbeiten` dialogs. |
 | 2026-12-12 | [`742a0ff`](742a0ff.md) | Allowed users to configure a custom picture in **Settings → Base info** (`Basisdaten`) to replace the default QuixPOS logo tile in the article view, with automatic proportional downscaling on Android and web and one-tap reset back to the default logo. |
 | 2026-12-12 | [`34ce0bd`](34ce0bd.md) | Added virtual numeric keypads to the cash balance confirmation dialog (`Kassenbestand bestätigen`) and Admin PIN prompts (app-bar Admin unlock and passive Kundendisplay unlock), and switched `Summe glätten` and `Bar abschließen` (`Gegeben`) number entry to 2-decimal floating-comma (cent-shift) mode. |
