@@ -2,6 +2,8 @@
 
 # QuixPOS Android Changelog
 
+**Language:** English | [Deutsch](README.de.md)
+
 | Date | Commit | Summary |
 | --- | --- | --- |
 | 2026-12-14 | [`8d7e63d`](8d7e63d.md) | Refined the cash balance confirmation dialog (`Kassenbestand bestätigen`) to fit all Euro banknotes and coins without scrolling on standard tablets (`≥ 960×600 dp`) via a condensed inline summary bar, dense denomination badges, and tighter 28 dp input rows, while automatically switching to a fullscreen dialog on smaller displays. |
