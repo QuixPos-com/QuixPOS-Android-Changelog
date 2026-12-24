@@ -6,6 +6,8 @@
 
 | Date | Commit | Summary |
 | --- | --- | --- |
+| 2026-12-24 | [`40e0af2`](en/40e0af2.md) | Add in-app 3-channel changelog dialog |
+| 2026-12-24 | [`1087e31`](en/1087e31.md) | Enable showroom customer display default |
 | 2026-12-24 | [`79b4c4a`](en/79b4c4a.md) | Add long-press info across lists |
 | 2026-12-22 | [`f325554`](en/f325554.md) | Add category info long-press dialog |
 | 2026-12-22 | [`279a24d`](en/279a24d.md) | Improve hold-to-arm tile timer reliability |
