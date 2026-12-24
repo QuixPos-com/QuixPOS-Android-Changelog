@@ -6,6 +6,7 @@
 
 | Datum | Commit | Zusammenfassung |
 | --- | --- | --- |
+| 2026-12-24 | [`7074147`](de/7074147.md) | Zweispaltige Status- und Changelog-Dialoge |
 | 2026-12-24 | [`40e0af2`](de/40e0af2.md) | In-App-Changelog für drei Kanäle |
 | 2026-12-24 | [`1087e31`](de/1087e31.md) | Kundendisplay im Showroom aktivieren |
 | 2026-12-24 | [`79b4c4a`](de/79b4c4a.md) | Detaildialoge per langem Drücken |
