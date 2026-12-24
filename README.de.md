@@ -6,6 +6,9 @@
 
 | Datum | Commit | Zusammenfassung |
 | --- | --- | --- |
+| 2026-12-24 | [`355c5ba`](de/355c5ba.md) | Scanner-Eingaben für versteckte Lesezeichen blockieren |
+| 2026-12-24 | [`31c8bbc`](de/31c8bbc.md) | Weißes Aufblitzen bei Belegvorschau entfernen |
+| 2026-12-24 | [`5eaf992`](de/5eaf992.md) | Kanalauswahl aus Statusdialog entfernen |
 | 2026-12-24 | [`823085b`](de/823085b.md) | Belegansicht beim Schubladenschließen automatisch schließen |
 | 2026-12-24 | [`7074147`](de/7074147.md) | Zweispaltige Status- und Changelog-Dialoge |
 | 2026-12-24 | [`40e0af2`](de/40e0af2.md) | In-App-Changelog für drei Kanäle |

@@ -6,6 +6,9 @@
 
 | Date | Commit | Summary |
 | --- | --- | --- |
+| 2026-12-24 | [`355c5ba`](en/355c5ba.md) | Stop scanner leaking into bookmarks |
+| 2026-12-24 | [`31c8bbc`](en/31c8bbc.md) | Remove receipt preview loading flash |
+| 2026-12-24 | [`5eaf992`](en/5eaf992.md) | Remove channel selector from status |
 | 2026-12-24 | [`823085b`](en/823085b.md) | Auto-close receipt on drawer close |
 | 2026-12-24 | [`7074147`](en/7074147.md) | Two-column status and changelog dialogs |
 | 2026-12-24 | [`40e0af2`](en/40e0af2.md) | Add in-app 3-channel changelog dialog |
