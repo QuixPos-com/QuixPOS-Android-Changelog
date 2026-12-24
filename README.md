@@ -6,6 +6,7 @@
 
 | Date | Commit | Summary |
 | --- | --- | --- |
+| 2026-12-24 | [`823085b`](en/823085b.md) | Auto-close receipt on drawer close |
 | 2026-12-24 | [`7074147`](en/7074147.md) | Two-column status and changelog dialogs |
 | 2026-12-24 | [`40e0af2`](en/40e0af2.md) | Add in-app 3-channel changelog dialog |
 | 2026-12-24 | [`1087e31`](en/1087e31.md) | Enable showroom customer display default |
