@@ -6,6 +6,7 @@
 
 | Datum | Commit | Zusammenfassung |
 | --- | --- | --- |
+| 2026-12-24 | [`79b4c4a`](de/79b4c4a.md) | Detaildialoge per langem Drücken |
 | 2026-12-22 | [`f325554`](de/f325554.md) | Kategorieinformationen per langem Drücken |
 | 2026-12-22 | [`279a24d`](de/279a24d.md) | Zuverlässigere Timer für Haltekacheln |
 | 2026-12-22 | [`87ef411`](de/87ef411.md) | Web-Absturzberichte zuverlässiger senden |

@@ -6,6 +6,7 @@
 
 | Date | Commit | Summary |
 | --- | --- | --- |
+| 2026-12-24 | [`79b4c4a`](en/79b4c4a.md) | Add long-press info across lists |
 | 2026-12-22 | [`f325554`](en/f325554.md) | Add category info long-press dialog |
 | 2026-12-22 | [`279a24d`](en/279a24d.md) | Improve hold-to-arm tile timer reliability |
 | 2026-12-22 | [`87ef411`](en/87ef411.md) | Fix web crash report delivery |
