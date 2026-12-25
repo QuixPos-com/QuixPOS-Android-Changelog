@@ -6,6 +6,7 @@
 
 | Datum | Commit | Zusammenfassung |
 | --- | --- | --- |
+| 2026-12-25 | [`fad4bd8`](de/fad4bd8.md) | Optionalen internen Android-Sync-Server hinzufügen |
 | 2026-12-25 | [`53cf4fb`](de/53cf4fb.md) | Detaillierte Kategorie-Bildinfos anzeigen |
 | 2026-12-25 | [`9cd3ed0`](de/9cd3ed0.md) | Mehrbild-Überblendung für Kacheln hinzufügen |
 | 2026-12-25 | [`293d7c3`](de/293d7c3.md) | React Native und Abhängigkeiten aktualisieren |

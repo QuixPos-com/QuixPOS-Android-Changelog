@@ -6,6 +6,7 @@
 
 | Date | Commit | Summary |
 | --- | --- | --- |
+| 2026-12-25 | [`fad4bd8`](en/fad4bd8.md) | Add optional embedded Android sync server |
 | 2026-12-25 | [`53cf4fb`](en/53cf4fb.md) | Show category picture info details |
 | 2026-12-25 | [`9cd3ed0`](en/9cd3ed0.md) | Add multi-image tile crossfading |
 | 2026-12-25 | [`293d7c3`](en/293d7c3.md) | Upgrade React Native and dependencies |
