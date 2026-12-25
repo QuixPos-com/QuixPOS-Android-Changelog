@@ -6,6 +6,8 @@
 
 | Date | Commit | Summary |
 | --- | --- | --- |
+| 2026-12-25 | [`02e85a2`](en/02e85a2.md) | Fixed multi-category products and article image cropping |
+| 2026-12-25 | [`62dc566`](en/62dc566.md) | Added on-demand JNI tokens and QuixPOS Mgmt branding |
 | 2026-12-25 | [`7eb9880`](en/7eb9880.md) | Fixed duplicate QuixPOS Mgmt bookmark icon |
 | 2026-12-25 | [`fad4bd8`](en/fad4bd8.md) | Added optional embedded Android sync server |
 | 2026-12-25 | [`53cf4fb`](en/53cf4fb.md) | Expanded category picture info details |

@@ -6,6 +6,8 @@
 
 | Datum | Commit | Zusammenfassung |
 | --- | --- | --- |
+| 2026-12-25 | [`02e85a2`](de/02e85a2.md) | Mehrfachkategorien und Artikelbild-Zuschnitt behoben |
+| 2026-12-25 | [`62dc566`](de/62dc566.md) | On-Demand-JNI-Tokens und QuixPOS Mgmt-Branding hinzugefügt |
 | 2026-12-25 | [`7eb9880`](de/7eb9880.md) | Doppeltes QuixPOS Mgmt-Lesezeichensymbol behoben |
 | 2026-12-25 | [`fad4bd8`](de/fad4bd8.md) | Optionalen internen Android-Sync-Server hinzugefügt |
 | 2026-12-25 | [`53cf4fb`](de/53cf4fb.md) | Detaillierte Kategorie-Bildinfos hinzugefügt |
