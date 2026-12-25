@@ -6,6 +6,9 @@
 
 | Datum | Commit | Zusammenfassung |
 | --- | --- | --- |
+| 2026-12-25 | [`53cf4fb`](de/53cf4fb.md) | Detaillierte Kategorie-Bildinfos anzeigen |
+| 2026-12-25 | [`9cd3ed0`](de/9cd3ed0.md) | Mehrbild-Überblendung für Kacheln hinzufügen |
+| 2026-12-25 | [`293d7c3`](de/293d7c3.md) | React Native und Abhängigkeiten aktualisieren |
 | 2026-12-24 | [`355c5ba`](de/355c5ba.md) | Scanner-Eingaben für versteckte Lesezeichen blockieren |
 | 2026-12-24 | [`31c8bbc`](de/31c8bbc.md) | Weißes Aufblitzen bei Belegvorschau entfernen |
 | 2026-12-24 | [`5eaf992`](de/5eaf992.md) | Kanalauswahl aus Statusdialog entfernen |

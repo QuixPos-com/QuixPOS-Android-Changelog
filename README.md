@@ -6,6 +6,9 @@
 
 | Date | Commit | Summary |
 | --- | --- | --- |
+| 2026-12-25 | [`53cf4fb`](en/53cf4fb.md) | Show category picture info details |
+| 2026-12-25 | [`9cd3ed0`](en/9cd3ed0.md) | Add multi-image tile crossfading |
+| 2026-12-25 | [`293d7c3`](en/293d7c3.md) | Upgrade React Native and dependencies |
 | 2026-12-24 | [`355c5ba`](en/355c5ba.md) | Stop scanner leaking into bookmarks |
 | 2026-12-24 | [`31c8bbc`](en/31c8bbc.md) | Remove receipt preview loading flash |
 | 2026-12-24 | [`5eaf992`](en/5eaf992.md) | Remove channel selector from status |
