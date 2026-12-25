@@ -6,7 +6,7 @@
 
 | Datum | Commit | Zusammenfassung |
 | --- | --- | --- |
-| 2026-12-25 | [`7eb9880`](de/7eb9880.md) | Doppeltes Dashfront-Lesezeichensymbol behoben |
+| 2026-12-25 | [`7eb9880`](de/7eb9880.md) | Doppeltes QuixPOS Mgmt-Lesezeichensymbol behoben |
 | 2026-12-25 | [`fad4bd8`](de/fad4bd8.md) | Optionalen internen Android-Sync-Server hinzugefügt |
 | 2026-12-25 | [`53cf4fb`](de/53cf4fb.md) | Detaillierte Kategorie-Bildinfos hinzugefügt |
 | 2026-12-25 | [`9cd3ed0`](de/9cd3ed0.md) | Mehrbild-Überblendung für Kacheln hinzugefügt |

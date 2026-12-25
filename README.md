@@ -6,7 +6,7 @@
 
 | Date | Commit | Summary |
 | --- | --- | --- |
-| 2026-12-25 | [`7eb9880`](en/7eb9880.md) | Fixed duplicate Dashfront bookmark icon |
+| 2026-12-25 | [`7eb9880`](en/7eb9880.md) | Fixed duplicate QuixPOS Mgmt bookmark icon |
 | 2026-12-25 | [`fad4bd8`](en/fad4bd8.md) | Added optional embedded Android sync server |
 | 2026-12-25 | [`53cf4fb`](en/53cf4fb.md) | Expanded category picture info details |
 | 2026-12-25 | [`9cd3ed0`](en/9cd3ed0.md) | Added multi-image tile crossfading |
