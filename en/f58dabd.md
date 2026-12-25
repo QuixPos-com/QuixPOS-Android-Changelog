@@ -5,7 +5,7 @@
 
 ## Short Summary
 
-Add SumUp long-press hard cancel
+Added SumUp long-press hard cancel
 
 ## Summary
 

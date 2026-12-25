@@ -5,7 +5,7 @@
 
 ## Kurzzusammenfassung
 
-Milchglas-Weichzeichner für Katalog-Overlay
+Milchglas-Weichzeichner für Katalog-Overlay hinzugefügt
 
 ## Zusammenfassung
 

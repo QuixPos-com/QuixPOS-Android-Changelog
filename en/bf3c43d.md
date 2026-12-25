@@ -5,7 +5,7 @@
 
 ## Short Summary
 
-Add frosted-glass catalog backdrop blur
+Added frosted-glass catalog backdrop blur
 
 ## Summary
 

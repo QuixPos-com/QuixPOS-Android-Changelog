@@ -5,7 +5,7 @@
 
 ## Kurzzusammenfassung
 
-Optionalen internen Android-Sync-Server hinzufügen
+Optionalen internen Android-Sync-Server hinzugefügt
 
 ## Zusammenfassung
 

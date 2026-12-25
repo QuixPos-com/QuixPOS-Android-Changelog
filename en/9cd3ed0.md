@@ -5,7 +5,7 @@
 
 ## Short Summary
 
-Add multi-image tile crossfading
+Added multi-image tile crossfading
 
 ## Summary
 

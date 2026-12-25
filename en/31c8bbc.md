@@ -5,7 +5,7 @@
 
 ## Short Summary
 
-Remove receipt preview loading flash
+Removed receipt preview loading flash
 
 ## Summary
 

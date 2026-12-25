@@ -5,7 +5,7 @@
 
 ## Short Summary
 
-Trust local HTTPS bookmark certificates
+Enabled trust for local HTTPS bookmark certificates
 
 ## Summary
 

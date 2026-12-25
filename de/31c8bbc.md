@@ -5,7 +5,7 @@
 
 ## Kurzzusammenfassung
 
-Weißes Aufblitzen bei Belegvorschau entfernen
+Weißes Aufblitzen bei Belegvorschau entfernt
 
 ## Zusammenfassung
 

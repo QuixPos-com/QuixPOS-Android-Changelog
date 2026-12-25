@@ -5,7 +5,7 @@
 
 ## Kurzzusammenfassung
 
-Barzahlungsdialog und Ziffernblock verfeinern
+Barzahlungsdialog und Ziffernblock verfeinert
 
 ## Zusammenfassung
 

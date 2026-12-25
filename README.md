@@ -6,66 +6,66 @@
 
 | Date | Commit | Summary |
 | --- | --- | --- |
-| 2026-12-25 | [`fad4bd8`](en/fad4bd8.md) | Add optional embedded Android sync server |
-| 2026-12-25 | [`53cf4fb`](en/53cf4fb.md) | Show category picture info details |
-| 2026-12-25 | [`9cd3ed0`](en/9cd3ed0.md) | Add multi-image tile crossfading |
-| 2026-12-25 | [`293d7c3`](en/293d7c3.md) | Upgrade React Native and dependencies |
-| 2026-12-24 | [`355c5ba`](en/355c5ba.md) | Stop scanner leaking into bookmarks |
-| 2026-12-24 | [`31c8bbc`](en/31c8bbc.md) | Remove receipt preview loading flash |
-| 2026-12-24 | [`5eaf992`](en/5eaf992.md) | Remove channel selector from status |
-| 2026-12-24 | [`823085b`](en/823085b.md) | Auto-close receipt on drawer close |
-| 2026-12-24 | [`7074147`](en/7074147.md) | Two-column status and changelog dialogs |
-| 2026-12-24 | [`40e0af2`](en/40e0af2.md) | Add in-app 3-channel changelog dialog |
-| 2026-12-24 | [`1087e31`](en/1087e31.md) | Enable showroom customer display default |
-| 2026-12-24 | [`79b4c4a`](en/79b4c4a.md) | Add long-press info across lists |
-| 2026-12-22 | [`f325554`](en/f325554.md) | Add category info long-press dialog |
-| 2026-12-22 | [`279a24d`](en/279a24d.md) | Improve hold-to-arm tile timer reliability |
-| 2026-12-22 | [`87ef411`](en/87ef411.md) | Fix web crash report delivery |
-| 2026-12-22 | [`8589cba`](en/8589cba.md) | Fix customer display sequence numbers |
-| 2026-12-22 | [`d71a6a1`](en/d71a6a1.md) | Show selectable image sync errors |
-| 2026-12-22 | [`ed63c5e`](en/ed63c5e.md) | Trust local HTTPS bookmark certificates |
-| 2026-12-22 | [`746ecd3`](en/746ecd3.md) | Cache local mDNS hostname lookups |
-| 2026-12-22 | [`92c0eb3`](en/92c0eb3.md) | Add mDNS sync server discovery |
-| 2026-12-19 | [`1351986`](en/1351986.md) | Add inline save across Settings |
-| 2026-12-19 | [`f529b33`](en/f529b33.md) | Show Euro cash change breakdown |
-| 2026-12-18 | [`97a5a8b`](en/97a5a8b.md) | Open custom URLs in tabs |
-| 2026-12-18 | [`b06d10d`](en/b06d10d.md) | Improve bookmark media and insets |
-| 2026-12-18 | [`9771dc7`](en/9771dc7.md) | Dismiss dialogs with command barcodes |
-| 2026-12-18 | [`934bdb9`](en/934bdb9.md) | Default customer display output off |
-| 2026-12-18 | [`f58dabd`](en/f58dabd.md) | Add SumUp long-press hard cancel |
-| 2026-12-18 | [`b2a84f2`](en/b2a84f2.md) | Theme-aware default logo tile background |
-| 2026-12-18 | [`c8a1ad8`](en/c8a1ad8.md) | Route POS sounds to speaker |
-| 2026-12-18 | [`35ffe9c`](en/35ffe9c.md) | Add bookmark Google Sign-In support |
-| 2026-12-18 | [`6d23251`](en/6d23251.md) | Fix bookmark overlay and logo |
-| 2026-12-18 | [`58a718c`](en/58a718c.md) | Add in-app Website Bookmarks browser |
-| 2026-12-18 | [`808f04e`](en/808f04e.md) | Add customer display Category Matrix |
-| 2026-12-17 | [`c2e4232`](en/c2e4232.md) | Harden sync retries and recovery |
-| 2026-12-17 | [`9351810`](en/9351810.md) | Add Z-report preview print button |
-| 2026-12-17 | [`6fb6bf0`](en/6fb6bf0.md) | Update QuixPOS logo and icons |
-| 2026-12-15 | [`c9cc975`](en/c9cc975.md) | Fix orphaned SumUp pending transactions |
-| 2026-12-15 | [`2173530`](en/2173530.md) | Enlarge cash checkout on tablets |
-| 2026-12-14 | [`8524bec`](en/8524bec.md) | Add signature line to Z-reports |
-| 2026-12-14 | [`8d7e63d`](en/8d7e63d.md) | Fit cash count without scrolling |
-| 2026-12-14 | [`c741a56`](en/c741a56.md) | Flush landscape receipt sidebar bottom |
-| 2026-12-14 | [`26e57a2`](en/26e57a2.md) | Streamline cash balance action bar |
-| 2026-12-13 | [`5e5426f`](en/5e5426f.md) | Add Android background printer sharing |
-| 2026-12-13 | [`d3b48d1`](en/d3b48d1.md) | Use draft editing for items |
-| 2026-12-13 | [`24b05c7`](en/24b05c7.md) | Unify add and edit dialogs |
-| 2026-12-13 | [`36a11f4`](en/36a11f4.md) | Redesign add line item dialog |
-| 2026-12-13 | [`a3e126c`](en/a3e126c.md) | Add custom theme preset loading |
-| 2026-12-13 | [`66a7fd6`](en/66a7fd6.md) | Enable edge-to-edge bottom rendering |
-| 2026-12-13 | [`bbb1cf4`](en/bbb1cf4.md) | Refine cash checkout tablet layout |
-| 2026-12-13 | [`2a1b56b`](en/2a1b56b.md) | Stack cash checkout amount rows |
-| 2026-12-13 | [`e07770a`](en/e07770a.md) | Expand smooth total tap area |
-| 2026-12-13 | [`bf3c43d`](en/bf3c43d.md) | Add frosted-glass catalog backdrop blur |
-| 2026-12-12 | [`24a2650`](en/24a2650.md) | Upgrade Android SDKs and Kotlin |
-| 2026-12-12 | [`41b0e10`](en/41b0e10.md) | Upgrade React Native and Android |
-| 2026-12-12 | [`0f7359a`](en/0f7359a.md) | Add Euro cash quick-add icons |
-| 2026-12-12 | [`9b3f516`](en/9b3f516.md) | Three-column cash count tablet layout |
-| 2026-12-12 | [`742a0ff`](en/742a0ff.md) | Allow custom article view logo |
-| 2026-12-12 | [`34ce0bd`](en/34ce0bd.md) | Add keypads and cent-shift entry |
-| 2026-12-12 | [`a5977d2`](en/a5977d2.md) | Add HTTP/3 sync transport support |
-| 2026-12-12 | [`77a1d35`](en/77a1d35.md) | Add cash balance confirmation dialog |
-| 2026-12-12 | [`f68a595`](en/f68a595.md) | Fix Epson cash drawer status |
-| 2026-12-12 | [`d01608d`](en/d01608d.md) | Share local printers with Dashback |
-| 2026-12-12 | [`bdb7428`](en/bdb7428.md) | Overhaul SumUp Solo real-time webhooks |
+| 2026-12-25 | [`fad4bd8`](en/fad4bd8.md) | Added optional embedded Android sync server |
+| 2026-12-25 | [`53cf4fb`](en/53cf4fb.md) | Expanded category picture info details |
+| 2026-12-25 | [`9cd3ed0`](en/9cd3ed0.md) | Added multi-image tile crossfading |
+| 2026-12-25 | [`293d7c3`](en/293d7c3.md) | Upgraded React Native and dependencies |
+| 2026-12-24 | [`355c5ba`](en/355c5ba.md) | Stopped scanner leaking into bookmarks |
+| 2026-12-24 | [`31c8bbc`](en/31c8bbc.md) | Removed receipt preview loading flash |
+| 2026-12-24 | [`5eaf992`](en/5eaf992.md) | Removed channel selector from status |
+| 2026-12-24 | [`823085b`](en/823085b.md) | Added receipt auto-close on drawer close |
+| 2026-12-24 | [`7074147`](en/7074147.md) | Updated status and changelog dialogs to two columns |
+| 2026-12-24 | [`40e0af2`](en/40e0af2.md) | Added in-app 3-channel changelog dialog |
+| 2026-12-24 | [`1087e31`](en/1087e31.md) | Enabled showroom customer display by default |
+| 2026-12-24 | [`79b4c4a`](en/79b4c4a.md) | Added long-press info across lists |
+| 2026-12-22 | [`f325554`](en/f325554.md) | Added category info long-press dialog |
+| 2026-12-22 | [`279a24d`](en/279a24d.md) | Improved hold-to-arm tile timer reliability |
+| 2026-12-22 | [`87ef411`](en/87ef411.md) | Fixed web crash report delivery |
+| 2026-12-22 | [`8589cba`](en/8589cba.md) | Fixed customer display sequence numbers |
+| 2026-12-22 | [`d71a6a1`](en/d71a6a1.md) | Added selectable image sync errors |
+| 2026-12-22 | [`ed63c5e`](en/ed63c5e.md) | Enabled trust for local HTTPS bookmark certificates |
+| 2026-12-22 | [`746ecd3`](en/746ecd3.md) | Added caching for local mDNS hostname lookups |
+| 2026-12-22 | [`92c0eb3`](en/92c0eb3.md) | Added mDNS sync server discovery |
+| 2026-12-19 | [`1351986`](en/1351986.md) | Added inline save across Settings |
+| 2026-12-19 | [`f529b33`](en/f529b33.md) | Added Euro cash change breakdown |
+| 2026-12-18 | [`97a5a8b`](en/97a5a8b.md) | Added custom URL tabs in bookmarks |
+| 2026-12-18 | [`b06d10d`](en/b06d10d.md) | Improved bookmark media and insets |
+| 2026-12-18 | [`9771dc7`](en/9771dc7.md) | Expanded command barcodes to dismiss dialogs |
+| 2026-12-18 | [`934bdb9`](en/934bdb9.md) | Disabled customer display output by default |
+| 2026-12-18 | [`f58dabd`](en/f58dabd.md) | Added SumUp long-press hard cancel |
+| 2026-12-18 | [`b2a84f2`](en/b2a84f2.md) | Made default logo tile background theme-aware |
+| 2026-12-18 | [`c8a1ad8`](en/c8a1ad8.md) | Routed POS sounds to speaker |
+| 2026-12-18 | [`35ffe9c`](en/35ffe9c.md) | Added bookmark Google Sign-In support |
+| 2026-12-18 | [`6d23251`](en/6d23251.md) | Fixed bookmark overlay and logo |
+| 2026-12-18 | [`58a718c`](en/58a718c.md) | Added in-app Website Bookmarks browser |
+| 2026-12-18 | [`808f04e`](en/808f04e.md) | Added customer display Category Matrix |
+| 2026-12-17 | [`c2e4232`](en/c2e4232.md) | Hardened sync retries and recovery |
+| 2026-12-17 | [`9351810`](en/9351810.md) | Added Z-report preview print button |
+| 2026-12-17 | [`6fb6bf0`](en/6fb6bf0.md) | Updated QuixPOS logo and icons |
+| 2026-12-15 | [`c9cc975`](en/c9cc975.md) | Fixed orphaned SumUp pending transactions |
+| 2026-12-15 | [`2173530`](en/2173530.md) | Enlarged cash checkout on tablets |
+| 2026-12-14 | [`8524bec`](en/8524bec.md) | Added signature line to Z-reports |
+| 2026-12-14 | [`8d7e63d`](en/8d7e63d.md) | Optimized cash count to fit without scrolling |
+| 2026-12-14 | [`c741a56`](en/c741a56.md) | Aligned landscape receipt sidebar to bottom edge |
+| 2026-12-14 | [`26e57a2`](en/26e57a2.md) | Streamlined cash balance action bar |
+| 2026-12-13 | [`5e5426f`](en/5e5426f.md) | Added Android background printer sharing |
+| 2026-12-13 | [`d3b48d1`](en/d3b48d1.md) | Switched item editing to drafts |
+| 2026-12-13 | [`24b05c7`](en/24b05c7.md) | Unified add and edit dialogs |
+| 2026-12-13 | [`36a11f4`](en/36a11f4.md) | Redesigned add line item dialog |
+| 2026-12-13 | [`a3e126c`](en/a3e126c.md) | Added custom theme preset loading |
+| 2026-12-13 | [`66a7fd6`](en/66a7fd6.md) | Enabled edge-to-edge bottom rendering |
+| 2026-12-13 | [`bbb1cf4`](en/bbb1cf4.md) | Refined cash checkout tablet layout |
+| 2026-12-13 | [`2a1b56b`](en/2a1b56b.md) | Stacked cash checkout amount rows |
+| 2026-12-13 | [`e07770a`](en/e07770a.md) | Expanded smooth total tap area |
+| 2026-12-13 | [`bf3c43d`](en/bf3c43d.md) | Added frosted-glass catalog backdrop blur |
+| 2026-12-12 | [`24a2650`](en/24a2650.md) | Upgraded Android SDKs and Kotlin |
+| 2026-12-12 | [`41b0e10`](en/41b0e10.md) | Upgraded React Native and Android |
+| 2026-12-12 | [`0f7359a`](en/0f7359a.md) | Added Euro cash quick-add icons |
+| 2026-12-12 | [`9b3f516`](en/9b3f516.md) | Switched cash count to three columns on tablets |
+| 2026-12-12 | [`742a0ff`](en/742a0ff.md) | Allowed custom article view logo |
+| 2026-12-12 | [`34ce0bd`](en/34ce0bd.md) | Added keypads and cent-shift entry |
+| 2026-12-12 | [`a5977d2`](en/a5977d2.md) | Added HTTP/3 sync transport support |
+| 2026-12-12 | [`77a1d35`](en/77a1d35.md) | Added cash balance confirmation dialog |
+| 2026-12-12 | [`f68a595`](en/f68a595.md) | Fixed Epson cash drawer status |
+| 2026-12-12 | [`d01608d`](en/d01608d.md) | Added local printer sharing with Dashback |
+| 2026-12-12 | [`bdb7428`](en/bdb7428.md) | Overhauled SumUp Solo real-time webhooks |

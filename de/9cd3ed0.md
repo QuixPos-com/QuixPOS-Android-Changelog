@@ -5,7 +5,7 @@
 
 ## Kurzzusammenfassung
 
-Mehrbild-Überblendung für Kacheln hinzufügen
+Mehrbild-Überblendung für Kacheln hinzugefügt
 
 ## Zusammenfassung
 

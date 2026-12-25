@@ -5,7 +5,7 @@
 
 ## Short Summary
 
-Add bookmark Google Sign-In support
+Added bookmark Google Sign-In support
 
 ## Summary
 

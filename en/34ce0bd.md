@@ -5,7 +5,7 @@
 
 ## Short Summary
 
-Add keypads and cent-shift entry
+Added keypads and cent-shift entry
 
 ## Summary
 

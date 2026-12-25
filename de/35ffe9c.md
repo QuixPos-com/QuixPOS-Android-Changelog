@@ -5,7 +5,7 @@
 
 ## Kurzzusammenfassung
 
-Google-Anmeldung für Lesezeichen-Webseiten
+Google-Anmeldung für Lesezeichen-Webseiten hinzugefügt
 
 ## Zusammenfassung
 

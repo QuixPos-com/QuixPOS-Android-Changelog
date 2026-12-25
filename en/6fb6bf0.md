@@ -5,7 +5,7 @@
 
 ## Short Summary
 
-Update QuixPOS logo and icons
+Updated QuixPOS logo and icons
 
 ## Summary
 

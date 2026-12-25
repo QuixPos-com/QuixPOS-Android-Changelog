@@ -5,7 +5,7 @@
 
 ## Short Summary
 
-Route POS sounds to speaker
+Routed POS sounds to speaker
 
 ## Summary
 

@@ -5,7 +5,7 @@
 
 ## Kurzzusammenfassung
 
-SumUp-Abbruch per 10-Sekunden-Halten
+SumUp-Abbruch per 10-Sekunden-Halten hinzugefügt
 
 ## Zusammenfassung
 

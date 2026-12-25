@@ -5,7 +5,7 @@
 
 ## Kurzzusammenfassung
 
-Kassentöne über Gerätelautsprecher ausgeben
+Kassentöne auf Gerätelautsprecher umgeleitet
 
 ## Zusammenfassung
 

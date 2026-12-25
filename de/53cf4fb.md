@@ -5,7 +5,7 @@
 
 ## Kurzzusammenfassung
 
-Detaillierte Kategorie-Bildinfos anzeigen
+Detaillierte Kategorie-Bildinfos hinzugefügt
 
 ## Zusammenfassung
 

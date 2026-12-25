@@ -5,7 +5,7 @@
 
 ## Kurzzusammenfassung
 
-Neues QuixPOS-Logo und App-Icons
+QuixPOS-Logo und App-Icons aktualisiert
 
 ## Zusammenfassung
 

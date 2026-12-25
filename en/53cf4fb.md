@@ -5,7 +5,7 @@
 
 ## Short Summary
 
-Show category picture info details
+Expanded category picture info details
 
 ## Summary
 

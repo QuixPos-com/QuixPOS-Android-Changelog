@@ -5,7 +5,7 @@
 
 ## Kurzzusammenfassung
 
-Lokale HTTPS-Lesezeichenzertifikate vertrauen
+Vertrauen für lokale HTTPS-Lesezeichenzertifikate aktiviert
 
 ## Zusammenfassung
 

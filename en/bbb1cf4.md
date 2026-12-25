@@ -5,7 +5,7 @@
 
 ## Short Summary
 
-Refine cash checkout tablet layout
+Refined cash checkout tablet layout
 
 ## Summary
 

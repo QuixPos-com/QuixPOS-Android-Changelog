@@ -5,7 +5,7 @@
 
 ## Kurzzusammenfassung
 
-Ziffernblöcke und Cent-Shift-Eingabe hinzufügen
+Ziffernblöcke und Cent-Shift-Eingabe hinzugefügt
 
 ## Zusammenfassung
 
