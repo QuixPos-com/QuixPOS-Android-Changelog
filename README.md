@@ -6,6 +6,8 @@
 
 | Date | Commit | Summary |
 | --- | --- | --- |
+| 2026-12-26 | [`f765ee9`](en/f765ee9.md) | Enabled HTTPS port 8443 and LAN HTTPS URLs on the embedded server |
+| 2026-12-26 | [`1567481`](en/1567481.md) | Enabled password authentication with persistent secrets on the embedded server |
 | 2026-12-26 | [`4653454`](en/4653454.md) | Updated bug report link to quixpos.com/bugs |
 | 2026-12-26 | [`86137c1`](en/86137c1.md) | Fixed embedded server outbound HTTPS and AI chat freeze |
 | 2026-12-25 | [`02e85a2`](en/02e85a2.md) | Fixed multi-category products and article image cropping |

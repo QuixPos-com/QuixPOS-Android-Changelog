@@ -6,6 +6,8 @@
 
 | Datum | Commit | Zusammenfassung |
 | --- | --- | --- |
+| 2026-12-26 | [`f765ee9`](de/f765ee9.md) | HTTPS-Port 8443 und LAN-HTTPS-URLs für den eingebetteten Server aktiviert |
+| 2026-12-26 | [`1567481`](de/1567481.md) | Passwort-Authentifizierung mit persistenten Schlüsseln auf dem eingebetteten Server aktiviert |
 | 2026-12-26 | [`4653454`](de/4653454.md) | Bug-Report-Link auf quixpos.com/bugs aktualisiert |
 | 2026-12-26 | [`86137c1`](de/86137c1.md) | Ausgehendes HTTPS und KI-Chat-Hänger im internen Server behoben |
 | 2026-12-25 | [`02e85a2`](de/02e85a2.md) | Mehrfachkategorien und Artikelbild-Zuschnitt behoben |
