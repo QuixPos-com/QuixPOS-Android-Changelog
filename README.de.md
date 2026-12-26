@@ -6,6 +6,7 @@
 
 | Datum | Commit | Zusammenfassung |
 | --- | --- | --- |
+| 2026-12-26 | [`86137c1`](de/86137c1.md) | Ausgehendes HTTPS und KI-Chat-Hänger im internen Server behoben |
 | 2026-12-25 | [`02e85a2`](de/02e85a2.md) | Mehrfachkategorien und Artikelbild-Zuschnitt behoben |
 | 2026-12-25 | [`62dc566`](de/62dc566.md) | On-Demand-JNI-Tokens und QuixPOS Mgmt-Branding hinzugefügt |
 | 2026-12-25 | [`7eb9880`](de/7eb9880.md) | Doppeltes QuixPOS Mgmt-Lesezeichensymbol behoben |
