@@ -6,6 +6,7 @@
 
 | Date | Commit | Summary |
 | --- | --- | --- |
+| 2026-12-26 | [`4653454`](en/4653454.md) | Updated bug report link to quixpos.com/bugs |
 | 2026-12-26 | [`86137c1`](en/86137c1.md) | Fixed embedded server outbound HTTPS and AI chat freeze |
 | 2026-12-25 | [`02e85a2`](en/02e85a2.md) | Fixed multi-category products and article image cropping |
 | 2026-12-25 | [`62dc566`](en/62dc566.md) | Added on-demand JNI tokens and QuixPOS Mgmt branding |
