@@ -6,6 +6,8 @@
 
 | Date | Commit | Summary |
 | --- | --- | --- |
+| 2026-12-26 | [`fce35e2`](en/fce35e2.md) | Fixed embedded order upstream HTTP 403, removed Mandant ID from Sync Status, and showed the backend build version |
+| 2026-12-26 | [`c4796a7`](en/c4796a7.md) | Ran the embedded server as a high-priority foreground service with Wi-Fi mDNS, filled cloud indicator, and always-on printer sharing |
 | 2026-12-26 | [`f765ee9`](en/f765ee9.md) | Enabled HTTPS port 8443 and LAN HTTPS URLs on the embedded server |
 | 2026-12-26 | [`1567481`](en/1567481.md) | Enabled password authentication with persistent secrets on the embedded server |
 | 2026-12-26 | [`4653454`](en/4653454.md) | Updated bug report link to quixpos.com/bugs |
