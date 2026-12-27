@@ -6,6 +6,7 @@
 
 | Date | Commit | Summary |
 | --- | --- | --- |
+| 2026-12-27 | [`de4fe18`](en/de4fe18.md) | Vertically centered fogged dialogs with nav-bar clearance, aligned cash checkout keypad rows, and made Total due reset Cash given |
 | 2026-12-27 | [`3667325`](en/3667325.md) | Displayed total prices including forced option articles (Pfand) on POS article tiles |
 | 2026-12-26 | [`fce35e2`](en/fce35e2.md) | Fixed embedded order upstream HTTP 403, removed Mandant ID from Sync Status, and showed the backend build version |
 | 2026-12-26 | [`c4796a7`](en/c4796a7.md) | Ran the embedded server as a high-priority foreground service with Wi-Fi mDNS, filled cloud indicator, and always-on printer sharing |

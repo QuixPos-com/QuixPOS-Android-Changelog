@@ -6,6 +6,7 @@
 
 | Datum | Commit | Zusammenfassung |
 | --- | --- | --- |
+| 2026-12-27 | [`de4fe18`](de/de4fe18.md) | Dialoge vertikal zentriert, Ziffernblock-Reihen im Bar-Kassieren angeglichen und „Fälliger Betrag“ als Zurücksetzen-Schaltfläche ergänzt |
 | 2026-12-27 | [`3667325`](de/3667325.md) | Gesamtpreis inklusive verpflichtender Optionsartikel (Pfand) auf POS-Artikelkacheln angezeigt |
 | 2026-12-26 | [`fce35e2`](de/fce35e2.md) | HTTP-403-Fehler beim Auftrags-Sync an den internen Server behoben, Mandant-ID entfernt und Backend-Build-Version angezeigt |
 | 2026-12-26 | [`c4796a7`](de/c4796a7.md) | Eingebetteten Server als hochpriorisierten Vordergrunddienst mit WLAN-mDNS, gefülltem Cloud-Symbol und dauerhafter Druckerfreigabe betrieben |
