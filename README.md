@@ -6,7 +6,7 @@
 
 | Date | Commit | Summary |
 | --- | --- | --- |
-| 2026-12-29 | [`d8c0bd2`](en/d8c0bd2.md) | Added first-open setup dialog with internal server bootstrap, admin invite PIN, and Demo TSE toggle |
+| 2026-12-30 | [`d8c0bd2`](en/d8c0bd2.md) | Added first-open setup dialog (internal server, admin invite PIN, Demo TSE) and updated embedded server with FinTS 3.0 banking, OpenRouter balance warnings, improved AI vision/image tools, and performance upgrades |
 | 2026-12-27 | [`de4fe18`](en/de4fe18.md) | Vertically centered fogged dialogs with nav-bar clearance, aligned cash checkout keypad rows, and made Total due reset Cash given |
 | 2026-12-27 | [`3667325`](en/3667325.md) | Displayed total prices including forced option articles (Pfand) on POS article tiles |
 | 2026-12-26 | [`fce35e2`](en/fce35e2.md) | Fixed embedded order upstream HTTP 403, removed Mandant ID from Sync Status, and showed the backend build version |

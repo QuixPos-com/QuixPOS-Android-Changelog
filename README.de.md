@@ -6,7 +6,7 @@
 
 | Datum | Commit | Zusammenfassung |
 | --- | --- | --- |
-| 2026-12-29 | [`d8c0bd2`](de/d8c0bd2.md) | Ersteinrichtungs-Dialog mit internem Server, Admin-Einladungs-PIN und Demo-TSE-Schalter ergänzt |
+| 2026-12-30 | [`d8c0bd2`](de/d8c0bd2.md) | Ersteinrichtungs-Dialog (interner Server, Admin-Einladungs-PIN, Demo-TSE) ergänzt sowie eingebetteten Server um FinTS-3.0-Banking, OpenRouter-Guthabenwarnung, verbesserte KI-Bildanalyse/-Optimierung und Performance-Upgrades erweitert |
 | 2026-12-27 | [`de4fe18`](de/de4fe18.md) | Dialoge vertikal zentriert, Ziffernblock-Reihen im Bar-Kassieren angeglichen und „Fälliger Betrag“ als Zurücksetzen-Schaltfläche ergänzt |
 | 2026-12-27 | [`3667325`](de/3667325.md) | Gesamtpreis inklusive verpflichtender Optionsartikel (Pfand) auf POS-Artikelkacheln angezeigt |
 | 2026-12-26 | [`fce35e2`](de/fce35e2.md) | HTTP-403-Fehler beim Auftrags-Sync an den internen Server behoben, Mandant-ID entfernt und Backend-Build-Version angezeigt |
