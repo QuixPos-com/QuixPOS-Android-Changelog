@@ -6,6 +6,7 @@
 
 | Date | Commit | Summary |
 | --- | --- | --- |
+| 2027-01-01 | [`bca9e0c`](en/bca9e0c.md) | Added an internal line note input ("Note - not on receipt") to the add/edit line item dialogs and kept it out of printed receipts and the order-level note |
 | 2027-01-01 | [`8d80581`](en/8d80581.md) | Displayed the Android version code and embedded `dashrust` and `dashfront` build IDs in the About QuixPOS dialog |
 | 2027-01-01 | [`5bc2ee4`](en/5bc2ee4.md) | Displayed the Demo TSE server details (`tse.quixpos.com:20001`, bind PIN `12345678`, any serial) on the Cloud TSE settings page |
 | 2027-01-01 | [`07424d6`](en/07424d6.md) | Blocked Reset database once receipts exist until a database export succeeds, and displayed the release version name in the About QuixPOS dialog for APK and AAB builds |
