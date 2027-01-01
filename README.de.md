@@ -6,6 +6,7 @@
 
 | Datum | Commit | Zusammenfassung |
 | --- | --- | --- |
+| 2026-12-31 | [`6f90407`](de/6f90407.md) | Katalog-Kachelbilder quadratisch mit distanzabhängiger Randunschärfe erweitert und durchgehenden Schatten im unteren Systemleisten-Bereich auf Kassen- und Einstellungsansichten ergänzt |
 | 2026-12-31 | [`3c07a9f`](de/3c07a9f.md) | Signierte Android-Release- und Google-Play-AAB-Builds, vollflächiges adaptives App-Symbol sowie „Beenden“-Schaltfläche in der QuixPOS-Server-Benachrichtigung hinzugefügt |
 | 2026-12-30 | [`d8c0bd2`](de/d8c0bd2.md) | Ersteinrichtungs-Dialog (interner Server, Admin-Einladungs-PIN, Demo-TSE) ergänzt sowie eingebetteten Server um FinTS-3.0-Banking, OpenRouter-Guthabenwarnung, verbesserte KI-Bildanalyse/-Optimierung und Performance-Upgrades erweitert |
 | 2026-12-27 | [`de4fe18`](de/de4fe18.md) | Dialoge vertikal zentriert, Ziffernblock-Reihen im Bar-Kassieren angeglichen und „Fälliger Betrag“ als Zurücksetzen-Schaltfläche ergänzt |
