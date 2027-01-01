@@ -6,6 +6,7 @@
 
 | Datum | Commit | Zusammenfassung |
 | --- | --- | --- |
+| 2027-01-01 | [`5bc2ee4`](de/5bc2ee4.md) | Demo-TSE-Serverdaten (`tse.quixpos.com:20001`, Bind-PIN `12345678`, beliebige Seriennummer) auf der Cloud-TSE-Einstellungsseite angezeigt |
 | 2027-01-01 | [`07424d6`](de/07424d6.md) | „Datenbank zurücksetzen“ ab dem ersten Beleg bis nach einem erfolgreichen Datenbankexport gesperrt und den Release-Versionsnamen im Dialog „Über QuixPOS“ für APK- und AAB-Builds angezeigt |
 | 2027-01-01 | [`fc0f0cf`](de/fc0f0cf.md) | Eingebetteten QuixPOS-Server & Mgmt um FinTS-3.0-Sync/TAN-Umsätze, Auftrag-Konten-Verwaltung, Webshop-Auftragserweiterungen, integrierte QuixPOS-Wissensdatenbank für die KI und GPT-6-Luna-Standard-LLM aktualisiert |
 | 2026-12-31 | [`6f90407`](de/6f90407.md) | Katalog-Kachelbilder quadratisch mit distanzabhängiger Randunschärfe erweitert und durchgehenden Schatten im unteren Systemleisten-Bereich auf Kassen- und Einstellungsansichten ergänzt |
