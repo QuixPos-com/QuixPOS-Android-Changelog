@@ -6,6 +6,7 @@
 
 | Datum | Commit | Zusammenfassung |
 | --- | --- | --- |
+| 2027-01-01 | [`7585c70`](de/7585c70.md) | Kachel-Hintergrundfarben direkt in den Oberfläche-Einstellungen konfigurierbar gemacht und beim internen Server ohne Firma einen Button zu QuixPOS Mgmt statt „SSE stream ended“ angezeigt |
 | 2027-01-01 | [`bca9e0c`](de/bca9e0c.md) | Interne Positionsnotiz („Notiz - nicht auf dem Beleg“) in den Dialogen zum Hinzufügen und Bearbeiten von Positionen ergänzt |
 | 2027-01-01 | [`8d80581`](de/8d80581.md) | Android-Versionscode sowie die eingebetteten `dashrust`- und `dashfront`-Build-IDs im Dialog „Über QuixPOS“ angezeigt |
 | 2027-01-01 | [`5bc2ee4`](de/5bc2ee4.md) | Demo-TSE-Serverdaten (`tse.quixpos.com:20001`, Bind-PIN `12345678`, beliebige Seriennummer) auf der Cloud-TSE-Einstellungsseite angezeigt |
