@@ -6,6 +6,7 @@
 
 | Datum | Commit | Zusammenfassung |
 | --- | --- | --- |
+| 2027-01-01 | [`fc0f0cf`](de/fc0f0cf.md) | Eingebetteten QuixPOS-Server & Mgmt um FinTS-3.0-Sync/TAN-Umsätze, Auftrag-Konten-Verwaltung, Webshop-Auftragserweiterungen, integrierte QuixPOS-Wissensdatenbank für die KI und GPT-6-Luna-Standard-LLM aktualisiert |
 | 2026-12-31 | [`6f90407`](de/6f90407.md) | Katalog-Kachelbilder quadratisch mit distanzabhängiger Randunschärfe erweitert und durchgehenden Schatten im unteren Systemleisten-Bereich auf Kassen- und Einstellungsansichten ergänzt |
 | 2026-12-31 | [`3c07a9f`](de/3c07a9f.md) | Signierte Android-Release- und Google-Play-AAB-Builds, vollflächiges adaptives App-Symbol sowie „Beenden“-Schaltfläche in der QuixPOS-Server-Benachrichtigung hinzugefügt |
 | 2026-12-30 | [`d8c0bd2`](de/d8c0bd2.md) | Ersteinrichtungs-Dialog (interner Server, Admin-Einladungs-PIN, Demo-TSE) ergänzt sowie eingebetteten Server um FinTS-3.0-Banking, OpenRouter-Guthabenwarnung, verbesserte KI-Bildanalyse/-Optimierung und Performance-Upgrades erweitert |

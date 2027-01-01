@@ -6,6 +6,7 @@
 
 | Date | Commit | Summary |
 | --- | --- | --- |
+| 2027-01-01 | [`fc0f0cf`](en/fc0f0cf.md) | Updated embedded QuixPOS server & Mgmt with FinTS 3.0 sync/TAN transactions, Order Accounts management, webshop order extensions, built-in QuixPOS KB AI skill, and GPT-6-Luna default LLM |
 | 2026-12-31 | [`6f90407`](en/6f90407.md) | Stretched catalog tile images to squares with distance-progressive edge blur and added full-width bottom safe-area inset shadows on POS and Settings views |
 | 2026-12-31 | [`3c07a9f`](en/3c07a9f.md) | Added signed Android release & Google Play AAB builds, full-bleed adaptive app icon, and Stop button on the QuixPOS Server notification |
 | 2026-12-30 | [`d8c0bd2`](en/d8c0bd2.md) | Added first-open setup dialog (internal server, admin invite PIN, Demo TSE) and updated embedded server with FinTS 3.0 banking, OpenRouter balance warnings, improved AI vision/image tools, and performance upgrades |
